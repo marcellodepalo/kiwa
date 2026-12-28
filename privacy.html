@@ -39,7 +39,7 @@
       <article class="wrapper">
         <header>
           <h1>Privacy</h1>
-          <p class="subtitle">Last updated: December 27, 2026</p>
+          <p class="subtitle">Last updated: December 28, 2026</p>
         </header>
 
         <p>This policy explains how the Kiwa app for iPhone, iPad and iPhone Duo (“Kiwa”, “the app”) and this website handle your personal data. It is written to meet the EU General Data Protection Regulation (GDPR), the Italian Personal Data Protection Code (Legislative Decree 196/2003 as amended), the California Consumer Privacy Act as amended by the CPRA, and Apple’s App Store requirements.</p>
@@ -47,8 +47,9 @@
         <h2>In short</h2>
         <ul>
           <li>Kiwa has no account and no sign-up.</li>
-          <li>What you create in Kiwa is saved on your device. In versions of Kiwa that include iCloud sync, if you choose to sync, your expenses, your actions and the people you split with are also kept in your own iCloud account, so that they are the same on all your devices. Nothing is sent there until you say yes, and you can turn it off.</li>
+          <li>What you create in Kiwa is saved on your device. From version 1.1.0, if you choose to sync with iCloud, your expenses, your actions and the people you split with are also kept in your own iCloud account, so that they are the same on all your devices. Nothing is sent there until you say yes, and you can turn it off.</li>
           <li>If you invite someone to an expense or an action, they see that item, and only that one.</li>
+          <li>From version 1.1.0 you can ask Siri about your day. Siri is run by Apple, and you can turn each request off in Kiwa.</li>
           <li>None of it is sent to me or to any server I run, and I cannot read it.</li>
           <li>Kiwa contains no analytics, no advertising, no tracking and no third-party SDKs.</li>
           <li>I do not sell your personal data, and I do not track you across apps or websites. Your items reach other people only when you invite them.</li>
@@ -63,7 +64,7 @@
         <p>The actions, expenses, notes, people, tags, time zones and preferences you create are saved on your iPhone, in the app and in a storage area it shares only with the Kiwa widget so the widget can show your day. This data is protected by iOS and is included in your device backups according to your own iCloud or computer backup settings. Deleting the app deletes this data from the device. It does not delete what is in your iCloud account: see “iCloud sync” below.</p>
 
         <h2>iCloud sync</h2>
-        <p>This section applies to the versions of Kiwa that include iCloud sync. Versions without it keep these items on your device only. The first versions with it may sync your expenses only, and your actions later.</p>
+        <p>This section applies from version 1.1.0 of Kiwa, which syncs your expenses and your actions. Earlier versions keep them on your device only.</p>
         <p><strong>Your choice.</strong> Sync is off until you turn it on, on each device. Kiwa asks you whether to sync, and until you say yes these items stay on your device only. You can change your choice at any time in Menu › Permissions.</p>
         <p>If you say yes and your device is signed in to iCloud, Kiwa keeps the following, including the items you already have, in the private part of your iCloud account that Apple reserves for the app:</p>
         <ul>
@@ -73,13 +74,13 @@
           <li>your actions and their subtasks: title, notes, priority, dates and completion, and the names and contact identifiers of the people you chose to share them with;</li>
           <li>the links between these items and your reminders or calendar events, as identifiers only.</li>
         </ul>
-        <p>Your calendars, preferences, alerts, photos and attachments are not part of this sync.</p>
+        <p>Your calendars, your preferences and your alerts are not part of this sync.</p>
         <p>The content of these items is stored in encrypted fields. Apple stores it on its servers to provide iCloud. I have no access to it.</p>
         <p><strong>Turning it off.</strong> In Menu › Permissions you can stop syncing on each device. It takes effect the next time you open Kiwa. Your items stay on the device, and what was already in iCloud stays there.</p>
         <p><strong>Deleting it.</strong> An item you delete in Kiwa is also deleted from iCloud and from your other devices, as soon as they sync. To delete everything Kiwa keeps in iCloud, use the iCloud storage settings of your device. The copies on your devices stay until you delete them there. Items you had shared are then no longer available to the people you invited.</p>
 
         <h2>Sharing with other people</h2>
-        <p>In versions that include it, you can invite other people to a single expense or action. Until you invite them, the people you split an expense with, or choose for an action, are only names in your own copy: Kiwa does not contact them and they receive nothing. Nothing is shared until you send an invitation.</p>
+        <p>From version 1.1.0, you can invite other people to a single expense or action. Until you invite them, the people you split an expense with, or choose for an action, are only names in your own copy: Kiwa does not contact them and they receive nothing. Nothing is shared until you send an invitation.</p>
         <p>Sharing works through iCloud, so it needs iCloud sync, both for you and for the people you invite. If someone opens an invitation with sync off, Kiwa asks them first; saying yes also syncs their own items, in their own iCloud account.</p>
         <p><strong>What the people you invite see.</strong> The item itself: for an expense its title, date, note, amount, who paid, how it is split, what was paid back, and the names of everyone in the split as you wrote them in Kiwa; for an action its title, notes, priority, dates, completion and subtasks. They may also see the name on your Apple Account, and an identifier iCloud uses to tell participants apart. You may see the same about them.</p>
         <p><strong>What they do not see.</strong> Your other items, your categories, your contacts’ details, your alerts, the list of people you chose, and your links to reminders and events.</p>
@@ -93,21 +94,21 @@
         <ul>
           <li><strong>Calendars and Reminders</strong> — to show, create and edit your events and to keep your actions in step with your calendars. Kiwa reads and writes them through iOS on your device. If your calendars are synced with a service such as iCloud, Google or Exchange, that sync is performed by iOS and governed by that provider’s privacy policy.</li>
           <li><strong>Contacts</strong> — to let you mention people in events, actions and expenses. Your address book is read on your device and is never uploaded as a whole. If iCloud sync is on, the name and the contact identifier of the people you split expenses with or share actions with are kept in your iCloud account, as described above.</li>
-          <li><strong>Location</strong> — to suggest places near you when you set where an event takes place. Your location is used on your device and is not stored or sent to me. See “Apple services” below.</li>
-          <li><strong>Notifications</strong> — can be allowed from Menu › Permissions. The alerts you set on events are saved on your calendar and delivered by iOS; Kiwa itself does not send you notifications today.</li>
+          <li><strong>Location</strong> — Kiwa does not ask for your location today. You set where an event takes place by searching for it: see “Apple services” below.</li>
+          <li><strong>Notifications</strong> — to remind you of your events. The alerts you set on an event are saved in your calendar and, if you allow notifications, Kiwa also schedules them on your device. They are not sent through any server of mine. The reminders you set on an action are saved in the Reminders app, which delivers them.</li>
           <li><strong>Microphone and Speech Recognition</strong> — to dictate the notes of your events and actions, only when you start dictating. See “Apple services” below.</li>
-          <li><strong>Siri</strong> — to add Kiwa shortcuts to Siri, from Menu › Siri Shortcuts.</li>
+          <li><strong>Siri</strong> — from version 1.1.0, you can ask Siri for your events, your actions and the invitations you have not answered, and to add an action. Kiwa needs no permission of its own for this, only access to your calendars to tell you about events. Your device must be unlocked before Siri reads out or adds anything. You can turn off each request in Menu › Siri Shortcuts: Siri may still suggest it, but Kiwa no longer carries it out.</li>
           <li><strong>Camera and Photo Library</strong> — only in earlier versions of Kiwa, and only if you turned on a receipt source in Menu › Expenses. Newer versions do not ask for either.</li>
         </ul>
-        <p>Photos you add to a note are chosen with the iOS photo picker, which gives Kiwa only the photos you pick: it does not need, and does not get, access to your photo library. Those photos stay on your device.</p>
+        <p>Notes in Kiwa are text only: you cannot add photos to them.</p>
 
         <h2>Apple services</h2>
         <p>Some features rely on services provided by Apple. When you use them, the data needed for the request is sent to Apple, not to me, and is handled under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>:</p>
         <ul>
-          <li><strong>Place search</strong> (Apple Maps) — the text you type when looking up a place for an event, and your approximate location if you allowed it, is sent to Apple to find matching places nearby.</li>
+          <li><strong>Place search</strong> (Apple Maps) — the text you type when looking up a place for an event is sent to Apple to find matching places.</li>
           <li><strong>Dictation</strong> (Speech Recognition) — when your device supports it, speech is recognised entirely on the device. If on-device recognition is not available, the audio is sent to Apple to be transcribed.</li>
-          <li><strong>Siri</strong> — voice requests are processed by Apple as described in Apple’s Siri privacy information.</li>
-          <li><strong>iCloud</strong> (CloudKit) — in versions that include it, stores and syncs your items, and delivers those you share, as described in “iCloud sync” and “Sharing with other people”.</li>
+          <li><strong>Siri</strong> — what you say is processed by Apple. To answer, Kiwa gives Siri only what you asked for, such as the titles and times of that day’s events or the titles of your actions. Kiwa does not keep your voice or your requests; an action you ask it to add is saved like any other.</li>
+          <li><strong>iCloud</strong> (CloudKit) — from version 1.1.0, if you turn sync on, stores and syncs your items, and delivers those you share, as described in “iCloud sync” and “Sharing with other people”.</li>
           <li><strong>App Store</strong> — purchases of Kiwa Pass are processed by Apple; see “In-app purchases” below.</li>
         </ul>
 
